@@ -61,12 +61,26 @@ agent-persona-clone/
 ├── README.md           ← This file
 ├── CHANGELOG.md        ← Track all persona changes
 ├── SETUP.md            ← Deployment guide
-└── persona/
-    ├── Soul.md         ← Personality, values, tone
-    ├── Identity.md     ← Self-concept, purpose, origin
-    ├── User.md         ← User understanding, perception
-    └── Memory.md       ← Shared history, growth over time
+├── persona/            ← Templates (fill these in for your agent)
+│   ├── Soul.md         ← Personality, values, tone
+│   ├── Identity.md     ← Self-concept, purpose, origin
+│   ├── User.md         ← User understanding, perception
+│   └── Memory.md       ← Shared history, growth over time
+└── examples/           ← A complete, filled-in example persona
+    ├── Soul.md         ← "Nova" — a fictional station-keeping AI
+    ├── Identity.md
+    ├── User.md
+    └── Memory.md
 ```
+
+## Example Persona
+
+The [`examples/`](examples/) folder contains a **complete, filled-in example** — the persona of **Nova**, a fictional station-keeping AI aboard the research station *Asteria Station*. It shows the intended shape of each file: a real name, a purpose, a user profile, and a memory log with timestamps and lessons. Fork it, rename Nova to your agent, and replace the fiction with your own details.
+
+## Related Repos
+
+- **[Hermes-evolution](https://github.com/iNfamousJerk/Hermes-evolution)** — a live, public example of this persona system in action: the real persona files of a self-improving agent, evolving over time.
+- **[homelab-infra-configs](https://github.com/iNfamousJerk/homelab-infra-configs)** — the sanitized infrastructure reference this agent ecosystem runs on (Docker Compose, monitoring, reverse proxy).
 
 ## Tips
 
